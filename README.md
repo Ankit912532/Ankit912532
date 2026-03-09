@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋 I'm Ankit 
 
-<!--
-**Ankit912532/Ankit912532** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 B.Tech Computer Science Student
+🚀 President of KCC Tech Club
+🔐 Cybersecurity Enthusiast | Developer | Tech Explorer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 🎓 B.Tech CSE at **KCC Institute of Technology**
+* 🏆 AKTU State Tech Fest **Robo Sumo Winner**
+* 👨‍💻 Building projects in **Cybersecurity, Bots, and Web Development**
+* 🌐 Founder of **Hackwik Community**
+* 🚀 Working on startup ideas like **Layered Comfort** and tech platforms
+
+---
+
+## 🛠️ Tech Stack
+
+💻 Languages
+Python • JavaScript • HTML • CSS • PHP
+
+⚙️ Tools
+Git • GitHub • Linux • VS Code • MySQL
+
+🤖 Interests
+Cybersecurity • Automation • Bots • DevOps • Web Development
+
+---
+
+## 🔥 Projects
+
+🔹 **Cyber Toolkit** – Cybersecurity automation tools
+🔹 **Telegram VC Music Bot** – Music streaming bot for Telegram groups
+🔹 **UnoMaster** – Multiplayer UNO-style web game
+🔹 **HackFlix** – Watch movies together platform
+
+---
+
+## 🌐 Connect With Me
+🔗 GitHub
+https://github.com/Ankit912532
+🔗 LinkedIn
+https://www.linkedin.com/in/ankit-vishwakarma-b1821b283
+
+⭐ *“Always learning. Always building.”*
